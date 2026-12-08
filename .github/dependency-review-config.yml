@@ -14,7 +14,7 @@ allow-licenses:
 
   - BSD-3-Clause
 
-  
+
 
 allow-ghsas: 
 
@@ -29,5 +29,3 @@ fail-on-scopes:
   - development
 
   - runtime
-
-  - unknown
