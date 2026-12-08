@@ -14,15 +14,7 @@ allow-licenses:
 
   - BSD-3-Clause
 
-
-
-deny-licenses: 
-
-  - LGPL-2.0
-
-  - BSD-2-Clause
-
-
+  
 
 allow-ghsas: 
 
