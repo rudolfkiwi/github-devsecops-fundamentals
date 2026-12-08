@@ -29,3 +29,7 @@ fail-on-scopes:
   - development
 
   - runtime
+
+  - unknown
+
+fail-on-unknown-licenses: true
