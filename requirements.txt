@@ -6,4 +6,3 @@ mkdocs-macros-plugin
 mkdocs-minify-plugin
 mkdocs-redirects
 nodeenv
-requests==2.19.1
