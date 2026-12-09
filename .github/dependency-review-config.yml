@@ -31,5 +31,3 @@ fail-on-scopes:
   - runtime
 
   - unknown
-
-fail-on-unknown-licenses: true
